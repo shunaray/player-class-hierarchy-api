@@ -1,0 +1,61 @@
+# Maven
+/target/
+/*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+/.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Build
+/*.war
+/*.ear
+
+# OS files
+ehthumbs.db
+
+# H2 database files (if any)
+/*.h2.db
+
+# Spring Boot
+spring-boot-*.jar
+
+# Maven wrapper
+/.mvn/wrapper/maven-wrapper.jar
+
+# Test output
+/surefire-reports/
+/jacoco.exec
+
+# Lombok generated
+**/generated-sources/
+
+# IntelliJ out
+/out/
+
+# Local environment
+.env
+
+# Sample data
+sample-data.json
